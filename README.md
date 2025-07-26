@@ -3,13 +3,12 @@
 <h1 align="center" style="color: white;">ℍ𝕖𝕪 𝕥𝕙𝕖𝕣𝕖!  <br> 𝕀'𝕞 𝕊𝕦𝕞𝕒𝕟𝕪𝕦 𝕊𝕙𝕒𝕣𝕞𝕒 👋<h1>
 
 
-- 🔭 I’m currently trying to be good at MERN 🤖*
+- 🔭 I’m currently good at MERN 🤖*
 
 
 - 📫 How to reach me: *sumanyukodan301@gmail.com*
 
 
-- ⚡ Fun fact: *I think I am better than most at doing stuff.*
 
 ### Connect with me:
 [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Sumanyu__Sharma)
