@@ -1,24 +1,39 @@
+<h1 align="center">Hey there, I'm Sumanyu Sharma 👋</h1>
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Profile Views" />
-<h1 align="center" style="color: white;">ℍ𝕖𝕪 𝕥𝕙𝕖𝕣𝕖!  <br> 𝕀'𝕞 𝕊𝕦𝕞𝕒𝕟𝕪𝕦 𝕊𝕙𝕒𝕣𝕞𝕒 👋<h1>
+<p align="center"><b>SDE-1 at MAF Carrefour</b></p>
 
+<p align="center">I like finding out how things work underneath: databases, networks, compilers. Then I build my own version to really understand them.</p>
 
-- 🔭 I’m currently good at MERN 🤖*
+---
 
+### 🧪 Things I've built
 
-- 📫 How to reach me: *sumanyukodan301@gmail.com*
+| Project | What it is |
+| --- | --- |
+| [myredis](https://github.com/Sumanyu301/myredis) | A Redis-compatible server from scratch in Java: RESP, an event loop, expiry, LRU eviction, AOF persistence |
+| [Multithreaded Proxy Server](https://github.com/Sumanyu301/Multithreaded_Proxy_Web_Sever_in_C) | An HTTP proxy in C, with and without an LRU cache |
+| [compiler_101](https://github.com/Sumanyu301/compiler_101) | Compiler basics, and learning assembly along the way |
+| [blog-website](https://github.com/Sumanyu301/blog-website) | A blogging platform on serverless backends, in TypeScript |
+| [cine-sync](https://github.com/Sumanyu301/cine-sync) | An app for watching movies |
+| [screen_share_rda](https://github.com/Sumanyu301/screen_share_rda) | Screen sharing in Python |
 
+### 🛠️ Languages and tools
 
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
 
-### Connect with me:
+### 📫 Reach me
+
 [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Sumanyu__Sharma)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sumanyu-sharma-975377263/)
-
-<img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" alt="Profile Views" />
-
-
-
-<h3 align="left" style="color: white;">Languages and Tools:</h3>
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumanyukodan301@gmail.com)
